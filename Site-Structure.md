@@ -1,5 +1,3 @@
-* Basic Website Structure:
-
 * Login
 
 * User’s Vehicle Submission Page:
