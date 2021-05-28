@@ -1,6 +1,4 @@
-DB Schema
-
-Vehicle
+**Vehicle**
 
 VIN (Primary Key)  : String
 
@@ -24,7 +22,7 @@ VehicleVIN (Foreign Key) : String
 
 PhotoUrl   : String
 
-User
+**User**
 
 Id (Primary Key)  : Long
 
@@ -36,13 +34,13 @@ Email  : String
 
 PhoneNumber  : Int
 
-History (Not a model)
+**History (Not a model)**
 
 UserID (foreign key) : Long
 
 VehicleVIN (foreign key) : String
 
-Inventory
+**Inventory**
 
 VehicleVIN (foreign key) : String
 
